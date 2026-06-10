@@ -211,7 +211,7 @@ void comprar(int pos){
             item.nombreProducto=listaProductos[i].nombre;
             item.precioProducto=listaProductos[i].precio;
             listaCarrito.push_back(item);
-            cout<<"¡Agregado al carrito "<<idC<<"!"<<endl;
+            cout<<"Â¡Agregado al carrito "<<idC<<"!"<<endl;
             guardarCarritoEnArchivo();
             return;
         }
@@ -337,7 +337,7 @@ void realizarFactura(int pos){
         }
 
         archivo.close();
-        cout<<"\n¡Su factura se ha generado exitosamente en 'Factura.txt'!"<<endl;
+        cout<<"\nÂ¡Su factura se ha generado exitosamente en 'Factura.txt'!"<<endl;
     } else {
         cout<<"Error al abrir el archivo de Factura.txt"<<endl;
     }
@@ -429,7 +429,7 @@ void Reporte(){
     std::cout<<"======================================";
 }
 
-// ----------------- MÓDULOS DE PARCIAL FINAL ----------------- //
+// ----------------- Parcial 3 ----------------- //
 
 void reporteMenorStock() {
     cout << "\n-- 5 PRODUCTOS CON MENOR STOCK (ASC) --  \n";
@@ -476,7 +476,7 @@ void reporteComentariosPorFecha() {
  
     cout << "Fecha \t\t Cantidad de Comentarios\n";
     cout << fechaBuscada << "\t" << contadorComentarios << "\n";
-} // <-- ¡AQUÍ ESTÁ LA LLAVE QUE FALTABA CORREGIDA!
+} 
 
 void reportePrecioMaxMin() {
     cout << "\n      --INFORME DE PRECIOS MAX Y MIN--       \n";
